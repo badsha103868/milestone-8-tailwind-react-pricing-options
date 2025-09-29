@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "name": "Starter Plan",
+    "price": "$19",
+    "billingCycle": "per month",
+    "description": "For those just starting their fitness journey.",
+    "features": [
+      "Access to gym equipment",
+      "Locker room access",
+      "Gym hours: 8 AM - 8 PM",
+      "Free Wi-Fi",
+      "Fitness app access (limited features)"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Basic Plan",
+    "popular" : true,
+    "price": "$29",
+    "billingCycle": "per month",
+    "description": "Basic fitness access with extended hours.",
+    "features": [
+      "Extended gym hours (6 AM - 10 PM)",
+      "1 free personal training session",
+      "Locker and shower access",
+      "Free Wi-Fi",
+      "Fitness tracking app integration",
+      "Monthly progress assessment"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Standard Plan",
+    "price": "$49",
+    "billingCycle": "per month",
+    "description": "Includes group classes and guest access.",
+    "features": [
+      "All Basic Plan features",
+      "Unlimited group classes",
+      "2 guest passes per month",
+      "Access to sauna",
+      "Free towel service",
+      "Basic nutrition guide"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Premium Plan",
+    "price": "$79",
+    "popular" : true,
+    "billingCycle": "per month",
+    "description": "Full-service access and personalized training.",
+    "features": [
+      "All Standard Plan features",
+      "Unlimited personal training",
+      "Nutrition consultation",
+      "24/7 gym access",
+      "Free parking",
+      "Priority support"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Couples Plan",
+    "price": "$99",
+    "billingCycle": "per month",
+    "description": "Shared membership for two people.",
+    "features": [
+      "Access for 2 members",
+      "All Premium features",
+      "Joint personal training session monthly",
+      "Shared locker access",
+      "Discounts on partner massages",
+      "Couples fitness workshops"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Elite Plan",
+    "price": "$129",
+    "billingCycle": "per month",
+    "description": "Ultimate access with VIP treatment and perks.",
+    "features": [
+      "All Premium Plan features",
+      "Private wellness coach",
+      "Monthly massage session",
+      "Exclusive VIP lounge access",
+      "Complimentary gym merchandise",
+      "Priority class reservations",
+      "Dedicated nutritionist"
+    ]
+  }
+]
